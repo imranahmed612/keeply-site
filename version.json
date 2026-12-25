@@ -1,6 +1,6 @@
 {
-  "versionName": "1.1.0",
-  "versionCode": 2,
-  "apkUrl": "https://github.com/imranahmed612/keeply-site/releases/download/v1.1.0/Keeply-release.apk",
-  "notes": "Documents, reminders and a smaller app size."
+  "versionName": "1.1.1",
+  "versionCode": 3,
+  "apkUrl": "https://github.com/imranahmed612/keeply-site/releases/download/v1.1.1/Keeply-release.apk",
+  "notes": "Smoother screen movement, step by step back navigation, and clearer expired warranty labels."
 }
