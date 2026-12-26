@@ -1,6 +1,6 @@
 {
-  "versionName": "1.1.1",
-  "versionCode": 3,
-  "apkUrl": "https://github.com/imranahmed612/keeply-site/releases/download/v1.1.1/Keeply-release.apk",
-  "notes": "Smoother screen movement, step by step back navigation, and clearer expired warranty labels."
+  "versionName": "1.2.0",
+  "versionCode": 4,
+  "apkUrl": "https://github.com/imranahmed612/keeply-site/releases/download/v1.2.0/Keeply-release.apk",
+  "notes": "Multi item receipt detection, pinch zoom photo viewer, and improved receipt accuracy."
 }
